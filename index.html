@@ -1290,7 +1290,7 @@ function guideSections(id, c){
 /* ---------- 技ごとの注意（特別な繰り返しなど） ---------- */
 const EL_NOTES = {};
 const noteFor = (ids, txt) => ids.split(" ").forEach(i => (EL_NOTES[i] ||= []).push(txt));
-for(let i = 1; i <= 48; i++) if(i !== 19 && i !== 31) noteFor(`FX-I-${i}`, "力技（Ⅰ-1〜48）は1演技に1つまで価値が認められる");
+for(let i = 1; i <= 48; i++) if(i !== 19 && i !== 31 && i !== 43) noteFor(`FX-I-${i}`, "力技（Ⅰ-1〜48）は1演技に1つまで価値が認められる");
 noteFor("FX-I-61 FX-I-62", "片足平均立ちの要求を満たす技（ない場合ND 0.30）");
 noteFor("FX-I-82", "前後に技を加えても難度の格上げにはならない");
 noteFor("PH-III-33 PH-III-34 PH-III-35 PH-III-39 PH-III-40 PH-III-41", "縦向きの3部分移動は最大2回まで");
